@@ -1,0 +1,85 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  background-color: #00ffbf;
+  text-align: center;
+}
+
+.container {
+  height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.game {
+  height: 60vmin;
+  width: 60vmin;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5vmin;
+}
+.box {
+  height: 18vmin;
+  width: 18vmin;
+  border-radius: 1rem;
+  border: none;
+  color: rgb(255, 255, 255);
+  box-shadow: 0 0 1rem rgba(151, 0, 171, 0.7);
+  font-size: 8vmin;
+  background-color: #1c3a28;
+}
+
+#reset {
+  padding: 1rem;
+  font-size: 1.5rem;
+  background-color: #6f5555;
+  color: white;
+  border-radius: 1rem;
+  border: none;
+}
+
+#new-bu {
+  padding: 1rem;
+  font-size: 1.5rem;
+  background-color: #6f5555;
+  color: white;
+  border-radius: 1rem;
+  border: none;
+}
+
+#msg {
+  color: #000000;
+  font-size: 5vmin;
+}
+
+.msgcon {
+  height: 30vmin;
+}
+
+.hide {
+  display: none;
+}
+
+
+.shipon
+{
+  font-size: larger;
+  color: rgb(135, 226, 196);
+}
+
+
+.devo
+{
+padding: 1rem;
+  font-size: 0.5rem;
+  
+  color: rgb(23, 23, 23);
+
+  border: none
+  
+}
